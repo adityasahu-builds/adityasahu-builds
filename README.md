@@ -76,5 +76,8 @@ Here are some ideas to get you started:
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=adityasahu-builds&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 <p align="center">
+  ## 📈 Contribution Graph
+
+[![Aditya's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=adityasahu-builds&theme=tokyo-night)](https://github.com/Ashutosh00710/github-readme-activity-graph)
   <img src="https://komarev.com/ghpvc/?username=adityasahu-builds&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
