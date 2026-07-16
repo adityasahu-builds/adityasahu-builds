@@ -11,6 +11,9 @@
 ---
 
 ## 🛠 Tech Stack
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,nodejs,express,mongodb,git,github,vscode,postman,linux,docker&perline=7"/>
+</p>
 
 ### Languages
 Python • JavaScript • TypeScript • C++
