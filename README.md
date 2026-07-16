@@ -61,9 +61,7 @@ Git • GitHub • VS Code • Postman
 **adityasahu-builds/adityasahu-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=adityasahu-builds&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-</p>
+
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
@@ -74,3 +72,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=adityasahu-builds&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
