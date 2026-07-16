@@ -72,6 +72,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+  ## 🏆 GitHub Trophies
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=adityasahu-builds&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=adityasahu-builds&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
