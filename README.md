@@ -45,7 +45,15 @@ Git • GitHub • VS Code • Postman
 - 📧 Email: (Add Email)
 
 
-<!--
+---
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=adityasahu-builds&show_icons=true&theme=tokyonight)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=adityasahu-builds&theme=tokyonight)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=adityasahu-builds&layout=compact&theme=tokyonight)<!--
 **adityasahu-builds/adityasahu-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
