@@ -1,4 +1,49 @@
-## Hi there 👋
+# Hi 👋, I'm Aditya Sahu
+
+## 🚀 About Me
+- 🎓 CSE (AI & ML) Student
+- 💻 Full Stack Developer
+- 🐍 Python Developer
+- 🤖 Learning AI & Machine Learning
+- 🌱 Currently building real-world projects
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+Python • JavaScript • TypeScript • C++
+
+### Frontend
+React • HTML • CSS • Tailwind CSS
+
+### Backend
+Node.js • Express.js
+
+### Database
+MongoDB
+
+### Tools
+Git • GitHub • VS Code • Postman
+
+---
+
+## 📌 Featured Projects
+
+- 🌐 Portfolio Website
+- 🤖 AI Assistant
+- 📈 Stock Prediction AI (Coming Soon)
+- 🔐 Authentication System
+- 📬 Contact Management API
+
+---
+
+## 📫 Connect with Me
+
+- 💼 LinkedIn: (Add your LinkedIn)
+- 🌐 Portfolio: (Add Portfolio Link)
+- 📧 Email: (Add Email)
+
 
 <!--
 **adityasahu-builds/adityasahu-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
